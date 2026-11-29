@@ -36184,15 +36184,15 @@
  ],
  "stats": {
   "alerts": 0,
-  "checks": 3,
-  "last_check": 1795921047,
+  "checks": 4,
+  "last_check": 1795952826,
   "last_digest": "2026-11-27",
   "new": 0,
   "tracked": {
-   "academy": 148,
+   "academy": 147,
    "amc": 9,
-   "cinematheque": 78,
-   "revivalhub": 954
+   "cinematheque": 68,
+   "revivalhub": 932
   }
  }
 }
