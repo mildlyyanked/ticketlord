@@ -1880,6 +1880,11 @@
    "last_seen": 1796342400,
    "title": "Elf"
   },
+  "cinematheque:5566565": {
+   "first_seen": 1796342400,
+   "last_seen": 1796342400,
+   "title": "The Fugitive"
+  },
   "cinematheque:5566575": {
    "first_seen": 1795132800,
    "last_seen": 1796342400,
@@ -1894,6 +1899,11 @@
    "first_seen": 1796083200,
    "last_seen": 1796342400,
    "title": "Merry Christmas Mr. Lawrence"
+  },
+  "cinematheque:5566589": {
+   "first_seen": 1796342400,
+   "last_seen": 1796342400,
+   "title": "Back to the Future"
   },
   "cinematheque:5566591": {
    "first_seen": 1795046400,
@@ -1949,6 +1959,11 @@
    "first_seen": 1795132800,
    "last_seen": 1796342400,
    "title": "My Summer of Love"
+  },
+  "cinematheque:5566613": {
+   "first_seen": 1796342400,
+   "last_seen": 1796342400,
+   "title": "Mccabe & Mrs. Miller"
   },
   "cinematheque:5566615": {
    "first_seen": 1796256000,
@@ -2025,6 +2040,16 @@
    "last_seen": 1796342400,
    "title": "Rex: A Dinosaur\u2019s Story"
   },
+  "cinematheque:5566651": {
+   "first_seen": 1796342400,
+   "last_seen": 1796342400,
+   "title": "Yaniv Raz Presents SMILES OF A SUMMER NIGHT"
+  },
+  "cinematheque:5566653": {
+   "first_seen": 1796342400,
+   "last_seen": 1796342400,
+   "title": "L'innocente"
+  },
   "cinematheque:5566655": {
    "first_seen": 1796083200,
    "last_seen": 1796342400,
@@ -2034,6 +2059,16 @@
    "first_seen": 1795046400,
    "last_seen": 1796342400,
    "title": "Brewster Mccloud"
+  },
+  "cinematheque:5566673": {
+   "first_seen": 1796342400,
+   "last_seen": 1796342400,
+   "title": "The Craft"
+  },
+  "cinematheque:5566679": {
+   "first_seen": 1796342400,
+   "last_seen": 1796342400,
+   "title": "The Departed"
   },
   "cinematheque:5566719": {
    "first_seen": 1794528000,
@@ -3110,6 +3145,11 @@
    "last_seen": 1796342400,
    "title": "The Match Factory Girl"
   },
+  "cinematheque:5568856": {
+   "first_seen": 1796342400,
+   "last_seen": 1796342400,
+   "title": "Horse Feathers / a Night in Casablanca"
+  },
   "cinematheque:5568906": {
    "first_seen": 1794960000,
    "last_seen": 1796342400,
@@ -3144,6 +3184,11 @@
    "first_seen": 1796083200,
    "last_seen": 1796342400,
    "title": "DIE HARD in 70mm"
+  },
+  "cinematheque:5569380": {
+   "first_seen": 1796342400,
+   "last_seen": 1796342400,
+   "title": "It's a Wonderful Life"
   },
   "cinematheque:5569477": {
    "first_seen": 1791849600,
@@ -3395,6 +3440,11 @@
    "last_seen": 1795824000,
    "title": "Inside Job"
   },
+  "cinematheque:5571673": {
+   "first_seen": 1796342400,
+   "last_seen": 1796342400,
+   "title": "Queen at Sea"
+  },
   "cinematheque:5571679": {
    "first_seen": 1796342400,
    "last_seen": 1796342400,
@@ -3439,6 +3489,11 @@
    "first_seen": 1794528000,
    "last_seen": 1795305600,
    "title": "The Sacrifice"
+  },
+  "cinematheque:5572231": {
+   "first_seen": 1796342400,
+   "last_seen": 1796342400,
+   "title": "Beauty and the Beast"
   },
   "cinematheque:5572266": {
    "first_seen": 1795132800,
@@ -24265,6 +24320,11 @@
    "last_seen": 1793318400,
    "title": "Avital Ash Workshops Her Suicide Note"
   },
+  "url:https://americancinematheque.com/now-showing/back-to-the-future-12-27-2026|2026-12-27": {
+   "first_seen": 1796342400,
+   "last_seen": 1796342400,
+   "title": "Back to the Future"
+  },
   "url:https://americancinematheque.com/now-showing/backrooms-11-13-2026|2026-11-13": {
    "first_seen": 1793836800,
    "last_seen": 1794614400,
@@ -24289,6 +24349,11 @@
    "first_seen": 1796083200,
    "last_seen": 1796342400,
    "title": "Batman Returns"
+  },
+  "url:https://americancinematheque.com/now-showing/beauty-and-the-beast-12-26-2026|2026-12-26": {
+   "first_seen": 1796342400,
+   "last_seen": 1796342400,
+   "title": "Beauty and the Beast"
   },
   "url:https://americancinematheque.com/now-showing/begotten-10-16-2026|2026-10-16": {
    "first_seen": 1791849600,
@@ -24920,6 +24985,11 @@
    "last_seen": 1793664000,
    "title": "Hoppers"
   },
+  "url:https://americancinematheque.com/now-showing/horse-feathers-a-day-at-the-races-01-01-2027|2027-01-01": {
+   "first_seen": 1796342400,
+   "last_seen": 1796342400,
+   "title": "Horse Feathers / a Night in Casablanca"
+  },
   "url:https://americancinematheque.com/now-showing/house-of-r-presents-the-lord-of-the-rings-the-fellowship-of-the-ring-12-13-2026|2026-12-13": {
    "first_seen": 1795564800,
    "last_seen": 1796342400,
@@ -24987,6 +25057,11 @@
   },
   "url:https://americancinematheque.com/now-showing/its-a-wonderful-life-12-23-2026|2026-12-23": {
    "first_seen": 1796083200,
+   "last_seen": 1796342400,
+   "title": "It's a Wonderful Life"
+  },
+  "url:https://americancinematheque.com/now-showing/its-a-wonderful-life-12-24-2026-egyptian-7pm|2026-12-24": {
+   "first_seen": 1796342400,
    "last_seen": 1796342400,
    "title": "It's a Wonderful Life"
   },
@@ -25140,6 +25215,11 @@
    "last_seen": 1794787200,
    "title": "LAWRENCE OF ARABIA in 70MM"
   },
+  "url:https://americancinematheque.com/now-showing/linnocente-12-20-2026|2026-12-20": {
+   "first_seen": 1796342400,
+   "last_seen": 1796342400,
+   "title": "L'innocente"
+  },
   "url:https://americancinematheque.com/now-showing/listen-12-07-2026|2026-12-07": {
    "first_seen": 1795478400,
    "last_seen": 1796342400,
@@ -25183,6 +25263,11 @@
   "url:https://americancinematheque.com/now-showing/mccabe-and-mrs-miller-11-27-2026|2026-11-27": {
    "first_seen": 1794268800,
    "last_seen": 1795824000,
+   "title": "Mccabe & Mrs. Miller"
+  },
+  "url:https://americancinematheque.com/now-showing/mccabe-and-mrs-miller-12-11-2026|2026-12-11": {
+   "first_seen": 1796342400,
+   "last_seen": 1796342400,
    "title": "Mccabe & Mrs. Miller"
   },
   "url:https://americancinematheque.com/now-showing/merry-christmas-mr-lawrence-12-20-2026|2026-12-20": {
@@ -25359,6 +25444,11 @@
    "first_seen": 1791849600,
    "last_seen": 1793491200,
    "title": "Psycho"
+  },
+  "url:https://americancinematheque.com/now-showing/queen-at-sea-12-10-2026|2026-12-10": {
+   "first_seen": 1796342400,
+   "last_seen": 1796342400,
+   "title": "Queen at Sea"
   },
   "url:https://americancinematheque.com/now-showing/queen-of-the-damned-10-31-2026|2026-10-31": {
    "first_seen": 1791849600,
@@ -25615,6 +25705,11 @@
    "last_seen": 1795392000,
    "title": "The Changeling"
   },
+  "url:https://americancinematheque.com/now-showing/the-craft-12-26-2026|2026-12-26": {
+   "first_seen": 1796342400,
+   "last_seen": 1796342400,
+   "title": "The Craft"
+  },
   "url:https://americancinematheque.com/now-showing/the-curse-of-the-cat-people-12-18-2026|2026-12-18": {
    "first_seen": 1795046400,
    "last_seen": 1796342400,
@@ -25625,6 +25720,11 @@
    "last_seen": 1794873600,
    "title": "The Debut"
   },
+  "url:https://americancinematheque.com/now-showing/the-departed-12-26-2026|2026-12-26": {
+   "first_seen": 1796342400,
+   "last_seen": 1796342400,
+   "title": "The Departed"
+  },
   "url:https://americancinematheque.com/now-showing/the-exorcist-10-23-2026|2026-10-23": {
    "first_seen": 1792022400,
    "last_seen": 1792800000,
@@ -25634,6 +25734,11 @@
    "first_seen": 1793059200,
    "last_seen": 1794009600,
    "title": "The Fall Guy"
+  },
+  "url:https://americancinematheque.com/now-showing/the-fugitive-12-27-2026|2026-12-27": {
+   "first_seen": 1796342400,
+   "last_seen": 1796342400,
+   "title": "The Fugitive"
   },
   "url:https://americancinematheque.com/now-showing/the-game-10-21-2026|2026-10-21": {
    "first_seen": 1792022400,
@@ -25934,6 +26039,11 @@
    "first_seen": 1796342400,
    "last_seen": 1796342400,
    "title": "World War Z"
+  },
+  "url:https://americancinematheque.com/now-showing/yaniv-raz-presents-smiles-of-a-summer-night-12-20-2026|2026-12-20": {
+   "first_seen": 1796342400,
+   "last_seen": 1796342400,
+   "title": "Yaniv Raz Presents SMILES OF A SUMMER NIGHT"
   },
   "url:https://americancinematheque.com/now-showing/you-can-see-everything-11-15-2026|2026-11-15": {
    "first_seen": 1794182400,
@@ -38223,15 +38333,15 @@
   "revivalhub"
  ],
  "stats": {
-  "alerts": 31,
-  "checks": 4,
-  "last_check": 1796378021,
+  "alerts": 33,
+  "checks": 5,
+  "last_check": 1796410508,
   "last_digest": "2026-11-30",
-  "new": 66,
+  "new": 77,
   "tracked": {
    "academy": 141,
    "amc": 11,
-   "cinematheque": 88,
+   "cinematheque": 99,
    "revivalhub": 929
   }
  }
