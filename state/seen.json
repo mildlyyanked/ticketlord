@@ -38354,15 +38354,15 @@
  ],
  "stats": {
   "alerts": 35,
-  "checks": 7,
-  "last_check": 1796466603,
+  "checks": 8,
+  "last_check": 1796496825,
   "last_digest": "2026-11-30",
   "new": 79,
   "tracked": {
    "academy": 140,
    "amc": 12,
    "cinematheque": 94,
-   "revivalhub": 893
+   "revivalhub": 889
   }
  }
 }
