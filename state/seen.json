@@ -39889,15 +39889,15 @@
  ],
  "stats": {
   "alerts": 59,
-  "checks": 9,
-  "last_check": 1796518401,
+  "checks": 10,
+  "last_check": 1796546592,
   "last_digest": "2026-11-30",
   "new": 212,
   "tracked": {
-   "academy": 138,
+   "academy": 137,
    "amc": 11,
-   "cinematheque": 94,
-   "revivalhub": 1045
+   "cinematheque": 87,
+   "revivalhub": 1009
   }
  }
 }
