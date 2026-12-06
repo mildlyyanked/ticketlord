@@ -39889,8 +39889,8 @@
  ],
  "stats": {
   "alerts": 59,
-  "checks": 10,
-  "last_check": 1796546592,
+  "checks": 11,
+  "last_check": 1796579191,
   "last_digest": "2026-11-30",
   "new": 212,
   "tracked": {
