@@ -1890,6 +1890,11 @@
    "last_seen": 1796601600,
    "title": "Elf"
   },
+  "cinematheque:5566563": {
+   "first_seen": 1796601600,
+   "last_seen": 1796601600,
+   "title": "Paper Moon"
+  },
   "cinematheque:5566565": {
    "first_seen": 1796342400,
    "last_seen": 1796601600,
@@ -1904,6 +1909,11 @@
    "first_seen": 1795392000,
    "last_seen": 1796515200,
    "title": "Tender Loving Care"
+  },
+  "cinematheque:5566579": {
+   "first_seen": 1796601600,
+   "last_seen": 1796601600,
+   "title": "Eight Crazy Nights"
   },
   "cinematheque:5566585": {
    "first_seen": 1796083200,
@@ -2079,6 +2089,11 @@
    "first_seen": 1796342400,
    "last_seen": 1796601600,
    "title": "The Departed"
+  },
+  "cinematheque:5566681": {
+   "first_seen": 1796601600,
+   "last_seen": 1796601600,
+   "title": "Frank"
   },
   "cinematheque:5566719": {
    "first_seen": 1794528000,
@@ -3530,6 +3545,11 @@
    "last_seen": 1796083200,
    "title": "Stop Making Sense"
   },
+  "cinematheque:5572438": {
+   "first_seen": 1796601600,
+   "last_seen": 1796601600,
+   "title": "Midnight Run"
+  },
   "cinematheque:5572683": {
    "first_seen": 1795478400,
    "last_seen": 1796601600,
@@ -3539,6 +3559,11 @@
    "first_seen": 1796083200,
    "last_seen": 1796601600,
    "title": "Batman Returns"
+  },
+  "cinematheque:5573083": {
+   "first_seen": 1796601600,
+   "last_seen": 1796601600,
+   "title": "Thunderbolt and Lightfoot"
   },
   "cinematheque:5573353": {
    "first_seen": 1796083200,
@@ -26060,6 +26085,11 @@
    "last_seen": 1792972800,
    "title": "Ed Wood"
   },
+  "url:https://americancinematheque.com/now-showing/eight-crazy-nights-12-12-2026|2026-12-12": {
+   "first_seen": 1796601600,
+   "last_seen": 1796601600,
+   "title": "Eight Crazy Nights"
+  },
   "url:https://americancinematheque.com/now-showing/elf-12-24-2026|2026-12-24": {
    "first_seen": 1796083200,
    "last_seen": 1796601600,
@@ -26119,6 +26149,11 @@
    "first_seen": 1795046400,
    "last_seen": 1796428800,
    "title": "Fjord / R.m.n."
+  },
+  "url:https://americancinematheque.com/now-showing/frank-12-27-2026|2026-12-27": {
+   "first_seen": 1796601600,
+   "last_seen": 1796601600,
+   "title": "Frank"
   },
   "url:https://americancinematheque.com/now-showing/friday-night-lights-11-19-2026|2026-11-19": {
    "first_seen": 1794441600,
@@ -26540,6 +26575,11 @@
    "last_seen": 1796601600,
    "title": "Michael"
   },
+  "url:https://americancinematheque.com/now-showing/midnight-run-12-29-2026|2026-12-29": {
+   "first_seen": 1796601600,
+   "last_seen": 1796601600,
+   "title": "Midnight Run"
+  },
   "url:https://americancinematheque.com/now-showing/mikey-and-nicky-11-01-2026|2026-11-01": {
    "first_seen": 1792713600,
    "last_seen": 1793577600,
@@ -26644,6 +26684,11 @@
    "first_seen": 1793318400,
    "last_seen": 1794182400,
    "title": "Pan's Labyrinth 3D"
+  },
+  "url:https://americancinematheque.com/now-showing/paper-moon-12-26-2026|2026-12-26": {
+   "first_seen": 1796601600,
+   "last_seen": 1796601600,
+   "title": "Paper Moon"
   },
   "url:https://americancinematheque.com/now-showing/paper-tiger-paterson-11-03-2026|2026-11-03": {
    "first_seen": 1793145600,
@@ -27184,6 +27229,11 @@
    "first_seen": 1793750400,
    "last_seen": 1794700800,
    "title": "THREE BILLBOARDS OUTSIDE EBBING, MISSOURI / WILD HORSE NINE / Surprise Film"
+  },
+  "url:https://americancinematheque.com/now-showing/thunderbolt-and-lightfoot-12-19-2026|2026-12-19": {
+   "first_seen": 1796601600,
+   "last_seen": 1796601600,
+   "title": "Thunderbolt and Lightfoot"
   },
   "url:https://americancinematheque.com/now-showing/tight-lettuce-12-11-2026|2026-12-11": {
    "first_seen": 1795046400,
@@ -40418,12 +40468,16 @@
   "revivalhub"
  ],
  "stats": {
+  "alerts": 5,
+  "checks": 1,
+  "last_check": 1796679783,
   "last_digest": "2026-12-06",
+  "new": 5,
   "tracked": {
    "academy": 133,
    "amc": 9,
-   "cinematheque": 87,
-   "revivalhub": 1005
+   "cinematheque": 85,
+   "revivalhub": 1002
   }
  }
 }
