@@ -1855,6 +1855,11 @@
    "last_seen": 1796688000,
    "title": "House of R Presents the Lord of the Rings: The Fellowship of the Ring"
   },
+  "cinematheque:5566543": {
+   "first_seen": 1796688000,
+   "last_seen": 1796688000,
+   "title": "Mr. Irrelevant"
+  },
   "cinematheque:5566547": {
    "first_seen": 1796083200,
    "last_seen": 1796688000,
@@ -26615,6 +26620,11 @@
    "last_seen": 1792886400,
    "title": "Motherwitch"
   },
+  "url:https://americancinematheque.com/now-showing/mr-irrelevant-12-16-2026|2026-12-16": {
+   "first_seen": 1796688000,
+   "last_seen": 1796688000,
+   "title": "Mr. Irrelevant"
+  },
   "url:https://americancinematheque.com/now-showing/mr-soft-touch-12-18-2026|2026-12-18": {
    "first_seen": 1796083200,
    "last_seen": 1796688000,
@@ -40488,12 +40498,16 @@
   "revivalhub"
  ],
  "stats": {
+  "alerts": 1,
+  "checks": 1,
+  "last_check": 1796758979,
   "last_digest": "2026-12-07",
+  "new": 1,
   "tracked": {
    "academy": 131,
    "amc": 9,
-   "cinematheque": 86,
-   "revivalhub": 969
+   "cinematheque": 83,
+   "revivalhub": 968
   }
  }
 }
