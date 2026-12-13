@@ -40659,15 +40659,15 @@
  ],
  "stats": {
   "alerts": 5,
-  "checks": 6,
-  "last_check": 1797125290,
+  "checks": 7,
+  "last_check": 1797173845,
   "last_digest": "2026-12-08",
   "new": 15,
   "tracked": {
-   "academy": 125,
+   "academy": 124,
    "amc": 1,
-   "cinematheque": 82,
-   "revivalhub": 797
+   "cinematheque": 76,
+   "revivalhub": 769
   }
  }
 }
