@@ -1715,6 +1715,16 @@
    "last_seen": 1797033600,
    "title": "The Debut"
   },
+  "amc:amc-st-149686054": {
+   "first_seen": 1797379200,
+   "last_seen": 1797379200,
+   "title": "Hurricanna"
+  },
+  "amc:amc-st-149686055": {
+   "first_seen": 1797379200,
+   "last_seen": 1797379200,
+   "title": "Hurricanna"
+  },
   "cinematheque:5563671": {
    "first_seen": 1791849600,
    "last_seen": 1792281600,
@@ -26550,6 +26560,16 @@
    "last_seen": 1797120000,
    "title": "ALL OF A SUDDEN"
   },
+  "url:https://amctheatres.com/showtimes/all/2027-01-15/centurycity/all/149686054|2027-01-15": {
+   "first_seen": 1797379200,
+   "last_seen": 1797379200,
+   "title": "Hurricanna"
+  },
+  "url:https://amctheatres.com/showtimes/all/2027-01-16/centurycity/all/149686055|2027-01-16": {
+   "first_seen": 1797379200,
+   "last_seen": 1797379200,
+   "title": "Hurricanna"
+  },
   "url:https://americancinematheque.com/now-showing/200-cigarettes-12-31-2026|2026-12-31": {
    "first_seen": 1796947200,
    "last_seen": 1797379200,
@@ -42483,10 +42503,15 @@
   "revivalhub"
  ],
  "stats": {
+  "alerts": 1,
+  "checks": 1,
+  "last_check": 1797447025,
   "last_digest": "2026-12-15",
+  "new": 2,
   "tracked": {
    "academy": 119,
-   "cinematheque": 74,
+   "amc": 2,
+   "cinematheque": 72,
    "revivalhub": 836
   }
  }
