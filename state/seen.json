@@ -42809,15 +42809,15 @@
  ],
  "stats": {
   "alerts": 2,
-  "checks": 4,
-  "last_check": 1797559487,
+  "checks": 5,
+  "last_check": 1797580990,
   "last_digest": "2026-12-16",
   "new": 29,
   "tracked": {
-   "academy": 115,
+   "academy": 114,
    "amc": 2,
-   "cinematheque": 99,
-   "revivalhub": 785
+   "cinematheque": 96,
+   "revivalhub": 765
   }
  }
 }
