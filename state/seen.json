@@ -3295,6 +3295,11 @@
    "last_seen": 1797552000,
    "title": "The Kid"
   },
+  "cinematheque:5568898": {
+   "first_seen": 1797552000,
+   "last_seen": 1797552000,
+   "title": "Throne of Blood"
+  },
   "cinematheque:5568902": {
    "first_seen": 1797206400,
    "last_seen": 1797552000,
@@ -3310,10 +3315,20 @@
    "last_seen": 1797552000,
    "title": "Cinematic Void Presents COLD EYES OF FEAR"
   },
+  "cinematheque:5568928": {
+   "first_seen": 1797552000,
+   "last_seen": 1797552000,
+   "title": "The Only Living Pickpocket in New York"
+  },
   "cinematheque:5568942": {
    "first_seen": 1794960000,
    "last_seen": 1797552000,
    "title": "Cinematic Void Presents IDENTIKIT"
+  },
+  "cinematheque:5568966": {
+   "first_seen": 1797552000,
+   "last_seen": 1797552000,
+   "title": "That Man from Rio"
   },
   "cinematheque:5568968": {
    "first_seen": 1797465600,
@@ -3335,6 +3350,11 @@
    "last_seen": 1797552000,
    "title": "The Italian Job"
   },
+  "cinematheque:5568990": {
+   "first_seen": 1797552000,
+   "last_seen": 1797552000,
+   "title": "La Piscine"
+  },
   "cinematheque:5568996": {
    "first_seen": 1797465600,
    "last_seen": 1797552000,
@@ -3345,6 +3365,11 @@
    "last_seen": 1797552000,
    "title": "Death Wish II"
   },
+  "cinematheque:5569012": {
+   "first_seen": 1797552000,
+   "last_seen": 1797552000,
+   "title": "The Champagne Murders"
+  },
   "cinematheque:5569021": {
    "first_seen": 1794960000,
    "last_seen": 1797552000,
@@ -3354,6 +3379,11 @@
    "first_seen": 1797465600,
    "last_seen": 1797552000,
    "title": "The Ipcress File"
+  },
+  "cinematheque:5569040": {
+   "first_seen": 1797552000,
+   "last_seen": 1797552000,
+   "title": "Topkapi"
   },
   "cinematheque:5569045": {
    "first_seen": 1797552000,
@@ -3380,10 +3410,25 @@
    "last_seen": 1797552000,
    "title": "Sorcerer"
   },
+  "cinematheque:5569140": {
+   "first_seen": 1797552000,
+   "last_seen": 1797552000,
+   "title": "Last Year at Marienbad"
+  },
   "cinematheque:5569142": {
    "first_seen": 1797206400,
    "last_seen": 1797552000,
    "title": "Leviathan / the Return"
+  },
+  "cinematheque:5569144": {
+   "first_seen": 1797552000,
+   "last_seen": 1797552000,
+   "title": "Mystic River"
+  },
+  "cinematheque:5569146": {
+   "first_seen": 1797552000,
+   "last_seen": 1797552000,
+   "title": "The Umbrellas of Cherbourg / the Young Girls of Rochefort"
   },
   "cinematheque:5569148": {
    "first_seen": 1794960000,
@@ -27870,6 +27915,11 @@
    "last_seen": 1794787200,
    "title": "LA LA LAND in 70mm"
   },
+  "url:https://americancinematheque.com/now-showing/la-piscine-01-20-2027|2027-01-20": {
+   "first_seen": 1797552000,
+   "last_seen": 1797552000,
+   "title": "La Piscine"
+  },
   "url:https://americancinematheque.com/now-showing/laist-presents-her-01-16-2027|2027-01-16": {
    "first_seen": 1796947200,
    "last_seen": 1797552000,
@@ -27879,6 +27929,11 @@
    "first_seen": 1791849600,
    "last_seen": 1792972800,
    "title": "Last Night in Soho"
+  },
+  "url:https://americancinematheque.com/now-showing/last-year-at-marienbad-01-02-2027|2027-01-02": {
+   "first_seen": 1797552000,
+   "last_seen": 1797552000,
+   "title": "Last Year at Marienbad"
   },
   "url:https://americancinematheque.com/now-showing/late-night-bites-block-10-11-07-2026|2026-11-07": {
    "first_seen": 1791849600,
@@ -28034,6 +28089,11 @@
    "first_seen": 1795132800,
    "last_seen": 1796601600,
    "title": "My Summer of Love"
+  },
+  "url:https://americancinematheque.com/now-showing/mystic-river-01-03-2027|2027-01-03": {
+   "first_seen": 1797552000,
+   "last_seen": 1797552000,
+   "title": "Mystic River"
   },
   "url:https://americancinematheque.com/now-showing/new-black-hollywood-10-23-2026|2026-10-23": {
    "first_seen": 1791849600,
@@ -28420,6 +28480,11 @@
    "last_seen": 1795910400,
    "title": "That Day, on the Beach"
   },
+  "url:https://americancinematheque.com/now-showing/that-man-from-rio-01-16-2027|2027-01-16": {
+   "first_seen": 1797552000,
+   "last_seen": 1797552000,
+   "title": "That Man from Rio"
+  },
   "url:https://americancinematheque.com/now-showing/the-addams-family-10-29-2026|2026-10-29": {
    "first_seen": 1791849600,
    "last_seen": 1793318400,
@@ -28474,6 +28539,11 @@
    "first_seen": 1793750400,
    "last_seen": 1794355200,
    "title": "The Body"
+  },
+  "url:https://americancinematheque.com/now-showing/the-champagne-murders-01-23-2027|2027-01-23": {
+   "first_seen": 1797552000,
+   "last_seen": 1797552000,
+   "title": "The Champagne Murders"
   },
   "url:https://americancinematheque.com/now-showing/the-changeling-11-18-2026|2026-11-18": {
    "first_seen": 1794528000,
@@ -28635,6 +28705,11 @@
    "last_seen": 1797206400,
    "title": "The Ninth Configuration"
   },
+  "url:https://americancinematheque.com/now-showing/the-only-living-pickpocket-in-new-york-01-09-2027|2027-01-09": {
+   "first_seen": 1797552000,
+   "last_seen": 1797552000,
+   "title": "The Only Living Pickpocket in New York"
+  },
   "url:https://americancinematheque.com/now-showing/the-patsy-11-15-2026|2026-11-15": {
    "first_seen": 1792022400,
    "last_seen": 1794787200,
@@ -28710,6 +28785,11 @@
    "last_seen": 1793577600,
    "title": "The Twelve Chairs"
   },
+  "url:https://americancinematheque.com/now-showing/the-umbrellas-of-cherbourg-the-young-girls-of-rochefort-01-03-2027|2027-01-03": {
+   "first_seen": 1797552000,
+   "last_seen": 1797552000,
+   "title": "The Umbrellas of Cherbourg / the Young Girls of Rochefort"
+  },
   "url:https://americancinematheque.com/now-showing/the-violinist-11-20-2026|2026-11-20": {
    "first_seen": 1794268800,
    "last_seen": 1795219200,
@@ -28744,6 +28824,11 @@
    "first_seen": 1793750400,
    "last_seen": 1794700800,
    "title": "THREE BILLBOARDS OUTSIDE EBBING, MISSOURI / WILD HORSE NINE / Surprise Film"
+  },
+  "url:https://americancinematheque.com/now-showing/throne-of-blood-01-03-2027|2027-01-03": {
+   "first_seen": 1797552000,
+   "last_seen": 1797552000,
+   "title": "Throne of Blood"
   },
   "url:https://americancinematheque.com/now-showing/thunderbolt-and-lightfoot-12-19-2026|2026-12-19": {
    "first_seen": 1796601600,
@@ -28789,6 +28874,11 @@
    "first_seen": 1796083200,
    "last_seen": 1797552000,
    "title": "Tokyo Godfathers"
+  },
+  "url:https://americancinematheque.com/now-showing/topkapi-01-28-2027|2027-01-28": {
+   "first_seen": 1797552000,
+   "last_seen": 1797552000,
+   "title": "Topkapi"
   },
   "url:https://americancinematheque.com/now-showing/two-seasons-two-strangers-11-14-2026|2026-11-14": {
    "first_seen": 1792022400,
@@ -42818,16 +42908,16 @@
   "revivalhub"
  ],
  "stats": {
-  "alerts": 3,
-  "checks": 7,
-  "last_check": 1797622770,
+  "alerts": 5,
+  "checks": 8,
+  "last_check": 1797636762,
   "last_digest": "2026-12-16",
-  "new": 30,
+  "new": 39,
   "tracked": {
-   "academy": 114,
+   "academy": 113,
    "amc": 2,
-   "cinematheque": 97,
-   "revivalhub": 765
+   "cinematheque": 106,
+   "revivalhub": 761
   }
  }
 }
