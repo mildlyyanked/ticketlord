@@ -3355,6 +3355,11 @@
    "last_seen": 1797552000,
    "title": "The Ipcress File"
   },
+  "cinematheque:5569045": {
+   "first_seen": 1797552000,
+   "last_seen": 1797552000,
+   "title": "Play Dirty"
+  },
   "cinematheque:5569048": {
    "first_seen": 1797465600,
    "last_seen": 1797552000,
@@ -28135,6 +28140,11 @@
    "last_seen": 1795651200,
    "title": "Planes, Trains and Automobiles"
   },
+  "url:https://americancinematheque.com/now-showing/play-dirty-01-30-2027|2027-01-30": {
+   "first_seen": 1797552000,
+   "last_seen": 1797552000,
+   "title": "Play Dirty"
+  },
   "url:https://americancinematheque.com/now-showing/poltergeist-10-31-2026|2026-10-31": {
    "first_seen": 1791849600,
    "last_seen": 1793491200,
@@ -42808,15 +42818,15 @@
   "revivalhub"
  ],
  "stats": {
-  "alerts": 2,
-  "checks": 6,
-  "last_check": 1797605659,
+  "alerts": 3,
+  "checks": 7,
+  "last_check": 1797622770,
   "last_digest": "2026-12-16",
-  "new": 29,
+  "new": 30,
   "tracked": {
    "academy": 114,
    "amc": 2,
-   "cinematheque": 96,
+   "cinematheque": 97,
    "revivalhub": 765
   }
  }
