@@ -42919,15 +42919,15 @@
  ],
  "stats": {
   "alerts": 6,
-  "checks": 9,
-  "last_check": 1797647575,
+  "checks": 10,
+  "last_check": 1797668908,
   "last_digest": "2026-12-16",
   "new": 40,
   "tracked": {
-   "academy": 113,
+   "academy": 112,
    "amc": 3,
-   "cinematheque": 106,
-   "revivalhub": 755
+   "cinematheque": 101,
+   "revivalhub": 732
   }
  }
 }
