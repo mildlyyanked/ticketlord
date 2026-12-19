@@ -42919,8 +42919,8 @@
  ],
  "stats": {
   "alerts": 6,
-  "checks": 10,
-  "last_check": 1797668908,
+  "checks": 11,
+  "last_check": 1797690770,
   "last_digest": "2026-12-16",
   "new": 40,
   "tracked": {
