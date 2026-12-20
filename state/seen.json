@@ -3405,6 +3405,11 @@
    "last_seen": 1797724800,
    "title": "Rehearsals for a Revolution"
   },
+  "cinematheque:5569072": {
+   "first_seen": 1797724800,
+   "last_seen": 1797724800,
+   "title": "2001: A SPACE ODYSSEY in 70mm"
+  },
   "cinematheque:5569074": {
    "first_seen": 1797206400,
    "last_seen": 1797724800,
@@ -26785,6 +26790,11 @@
    "last_seen": 1797724800,
    "title": "200 Cigarettes"
   },
+  "url:https://americancinematheque.com/now-showing/2001-a-space-odyssey-in-70mm-01-02-2027|2027-01-02": {
+   "first_seen": 1797724800,
+   "last_seen": 1797724800,
+   "title": "2001: A SPACE ODYSSEY in 70mm"
+  },
   "url:https://americancinematheque.com/now-showing/21st-annual-horrorthon-10-24-2026|2026-10-24": {
    "first_seen": 1791849600,
    "last_seen": 1792886400,
@@ -42918,16 +42928,12 @@
   "revivalhub"
  ],
  "stats": {
-  "alerts": 6,
-  "checks": 14,
-  "last_check": 1797727491,
-  "last_digest": "2026-12-16",
-  "new": 40,
+  "last_digest": "2026-12-19",
   "tracked": {
-   "academy": 110,
+   "academy": 109,
    "amc": 3,
-   "cinematheque": 101,
-   "revivalhub": 711
+   "cinematheque": 102,
+   "revivalhub": 686
   }
  }
 }
