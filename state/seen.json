@@ -3415,6 +3415,11 @@
    "last_seen": 1797811200,
    "title": "Minotaur / Loveless"
   },
+  "cinematheque:5569076": {
+   "first_seen": 1797811200,
+   "last_seen": 1797811200,
+   "title": "The Further Mis-adventures of Cliff Booth"
+  },
   "cinematheque:5569138": {
    "first_seen": 1797465600,
    "last_seen": 1797811200,
@@ -3884,6 +3889,11 @@
    "first_seen": 1796342400,
    "last_seen": 1796774400,
    "title": "Army of Darkness"
+  },
+  "cinematheque:5573621": {
+   "first_seen": 1797811200,
+   "last_seen": 1797811200,
+   "title": "RAY GUNN in 70mm"
   },
   "cinematheque:5573706": {
    "first_seen": 1797465600,
@@ -30870,6 +30880,11 @@
    "last_seen": 1793491200,
    "title": "Raw"
   },
+  "url:https://americancinematheque.com/now-showing/ray-gunn-in-70mm-01-09-2027|2027-01-09": {
+   "first_seen": 1797811200,
+   "last_seen": 1797811200,
+   "title": "RAY GUNN in 70mm"
+  },
   "url:https://americancinematheque.com/now-showing/rehearsals-for-a-revolution-01-05-2027|2027-01-05": {
    "first_seen": 1797465600,
    "last_seen": 1797811200,
@@ -31184,6 +31199,11 @@
    "first_seen": 1796342400,
    "last_seen": 1797811200,
    "title": "The Fugitive"
+  },
+  "url:https://americancinematheque.com/now-showing/the-further-mis-adventures-of-cliff-booth-01-05-2027|2027-01-05": {
+   "first_seen": 1797811200,
+   "last_seen": 1797811200,
+   "title": "The Further Mis-adventures of Cliff Booth"
   },
   "url:https://americancinematheque.com/now-showing/the-game-10-21-2026|2026-10-21": {
    "first_seen": 1792022400,
@@ -47348,16 +47368,16 @@
   "revivalhub"
  ],
  "stats": {
-  "alerts": 3,
-  "checks": 1,
-  "last_check": 1797868978,
+  "alerts": 5,
+  "checks": 2,
+  "last_check": 1797893778,
   "last_digest": "2026-12-20",
-  "new": 56,
+  "new": 58,
   "tracked": {
    "academy": 107,
    "amc": 3,
-   "cinematheque": 89,
-   "revivalhub": 1147
+   "cinematheque": 91,
+   "revivalhub": 1141
   }
  }
 }
