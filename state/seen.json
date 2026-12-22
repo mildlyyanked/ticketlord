@@ -1730,6 +1730,31 @@
    "last_seen": 1797897600,
    "title": "Hurricanna"
   },
+  "amc:amc-st-149732989": {
+   "first_seen": 1797897600,
+   "last_seen": 1797897600,
+   "title": "TANGLES"
+  },
+  "amc:amc-st-149732990": {
+   "first_seen": 1797897600,
+   "last_seen": 1797897600,
+   "title": "TANGLES"
+  },
+  "amc:amc-st-149823472": {
+   "first_seen": 1797897600,
+   "last_seen": 1797897600,
+   "title": "THE LIBERATION"
+  },
+  "amc:amc-st-149823473": {
+   "first_seen": 1797897600,
+   "last_seen": 1797897600,
+   "title": "THE LIBERATION"
+  },
+  "amc:amc-st-149823474": {
+   "first_seen": 1797897600,
+   "last_seen": 1797897600,
+   "title": "THE LIBERATION"
+  },
   "cinematheque:5563671": {
    "first_seen": 1791849600,
    "last_seen": 1792281600,
@@ -3325,6 +3350,16 @@
    "last_seen": 1797897600,
    "title": "The Only Living Pickpocket in New York"
   },
+  "cinematheque:5568930": {
+   "first_seen": 1797897600,
+   "last_seen": 1797897600,
+   "title": "THE INVITE in 35mm / WHO'S AFRAID OF VIRGINIA WOOLF?"
+  },
+  "cinematheque:5568936": {
+   "first_seen": 1797897600,
+   "last_seen": 1797897600,
+   "title": "Bob & Carol & Ted & Alice"
+  },
   "cinematheque:5568942": {
    "first_seen": 1794960000,
    "last_seen": 1797897600,
@@ -3419,6 +3454,11 @@
    "first_seen": 1797811200,
    "last_seen": 1797897600,
    "title": "The Further Mis-adventures of Cliff Booth"
+  },
+  "cinematheque:5569082": {
+   "first_seen": 1797897600,
+   "last_seen": 1797897600,
+   "title": "The Invite"
   },
   "cinematheque:5569138": {
    "first_seen": 1797465600,
@@ -29355,15 +29395,40 @@
    "last_seen": 1797897600,
    "title": "Angry Birds 3 - In-person Intro with Josh Gad"
   },
+  "url:https://amctheatres.com/showtimes/all/2027-01-09/centurycity/all/149823472|2027-01-09": {
+   "first_seen": 1797897600,
+   "last_seen": 1797897600,
+   "title": "THE LIBERATION"
+  },
+  "url:https://amctheatres.com/showtimes/all/2027-01-09/centurycity/all/149823474|2027-01-09": {
+   "first_seen": 1797897600,
+   "last_seen": 1797897600,
+   "title": "THE LIBERATION"
+  },
+  "url:https://amctheatres.com/showtimes/all/2027-01-10/centurycity/all/149823473|2027-01-10": {
+   "first_seen": 1797897600,
+   "last_seen": 1797897600,
+   "title": "THE LIBERATION"
+  },
   "url:https://amctheatres.com/showtimes/all/2027-01-15/centurycity/all/149686054|2027-01-15": {
    "first_seen": 1797379200,
    "last_seen": 1797897600,
    "title": "Hurricanna"
   },
+  "url:https://amctheatres.com/showtimes/all/2027-01-15/centurycity/all/149732989|2027-01-15": {
+   "first_seen": 1797897600,
+   "last_seen": 1797897600,
+   "title": "TANGLES"
+  },
   "url:https://amctheatres.com/showtimes/all/2027-01-16/centurycity/all/149686055|2027-01-16": {
    "first_seen": 1797379200,
    "last_seen": 1797897600,
    "title": "Hurricanna"
+  },
+  "url:https://amctheatres.com/showtimes/all/2027-01-16/centurycity/all/149732990|2027-01-16": {
+   "first_seen": 1797897600,
+   "last_seen": 1797897600,
+   "title": "TANGLES"
   },
   "url:https://americancinematheque.com/now-showing/200-cigarettes-12-31-2026|2026-12-31": {
    "first_seen": 1796947200,
@@ -29639,6 +29704,11 @@
    "first_seen": 1794528000,
    "last_seen": 1795046400,
    "title": "Blue Velvet"
+  },
+  "url:https://americancinematheque.com/now-showing/bob-carol-ted-alice-01-10-2027|2027-01-10": {
+   "first_seen": 1797897600,
+   "last_seen": 1797897600,
+   "title": "Bob & Carol & Ted & Alice"
   },
   "url:https://americancinematheque.com/now-showing/body-bags-12-14-2026|2026-12-14": {
    "first_seen": 1795046400,
@@ -31254,6 +31324,16 @@
    "first_seen": 1791849600,
    "last_seen": 1793491200,
    "title": "The Innocents"
+  },
+  "url:https://americancinematheque.com/now-showing/the-invite-01-08-2027|2027-01-08": {
+   "first_seen": 1797897600,
+   "last_seen": 1797897600,
+   "title": "The Invite"
+  },
+  "url:https://americancinematheque.com/now-showing/the-invite-in-35mm-whos-afraid-of-virginia-woolf-01-09-2027|2027-01-09": {
+   "first_seen": 1797897600,
+   "last_seen": 1797897600,
+   "title": "THE INVITE in 35mm / WHO'S AFRAID OF VIRGINIA WOOLF?"
   },
   "url:https://americancinematheque.com/now-showing/the-ipcress-file-01-26-2027|2027-01-26": {
    "first_seen": 1797465600,
@@ -47378,16 +47458,16 @@
   "revivalhub"
  ],
  "stats": {
-  "alerts": 0,
-  "checks": 1,
-  "last_check": 1797938422,
+  "alerts": 5,
+  "checks": 2,
+  "last_check": 1797963139,
   "last_digest": "2026-12-21",
-  "new": 0,
+  "new": 8,
   "tracked": {
    "academy": 105,
-   "amc": 3,
-   "cinematheque": 89,
-   "revivalhub": 1115
+   "amc": 8,
+   "cinematheque": 92,
+   "revivalhub": 1114
   }
  }
 }
