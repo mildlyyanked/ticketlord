@@ -47789,15 +47789,15 @@
  ],
  "stats": {
   "alerts": 0,
-  "checks": 6,
-  "last_check": 1798219272,
+  "checks": 7,
+  "last_check": 1798236499,
   "last_digest": "2026-12-23",
   "new": 0,
   "tracked": {
    "academy": 103,
    "amc": 11,
    "cinematheque": 108,
-   "revivalhub": 1018
+   "revivalhub": 1015
   }
  }
 }
