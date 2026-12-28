@@ -3435,6 +3435,11 @@
    "last_seen": 1798416000,
    "title": "Pitch Black"
   },
+  "cinematheque:5568946": {
+   "first_seen": 1798416000,
+   "last_seen": 1798416000,
+   "title": "Netflix Documentary Short Films Program"
+  },
   "cinematheque:5568956": {
    "first_seen": 1797984000,
    "last_seen": 1798416000,
@@ -31885,6 +31890,11 @@
    "last_seen": 1798416000,
    "title": "National Treasure"
   },
+  "url:https://americancinematheque.com/now-showing/netflix-documentary-short-films-program-01-12-2027|2027-01-12": {
+   "first_seen": 1798416000,
+   "last_seen": 1798416000,
+   "title": "Netflix Documentary Short Films Program"
+  },
   "url:https://americancinematheque.com/now-showing/new-black-hollywood-10-23-2026|2026-10-23": {
    "first_seen": 1791849600,
    "last_seen": 1792800000,
@@ -49293,16 +49303,16 @@
   "revivalhub"
  ],
  "stats": {
-  "alerts": 21,
-  "checks": 18,
-  "last_check": 1798447704,
+  "alerts": 22,
+  "checks": 19,
+  "last_check": 1798487824,
   "last_digest": "2026-12-23",
-  "new": 138,
+  "new": 139,
   "tracked": {
    "academy": 98,
    "amc": 11,
-   "cinematheque": 92,
-   "revivalhub": 1107
+   "cinematheque": 93,
+   "revivalhub": 1105
   }
  }
 }
