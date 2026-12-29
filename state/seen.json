@@ -49314,15 +49314,15 @@
  ],
  "stats": {
   "alerts": 23,
-  "checks": 20,
-  "last_check": 1798512786,
+  "checks": 21,
+  "last_check": 1798541038,
   "last_digest": "2026-12-23",
   "new": 140,
   "tracked": {
-   "academy": 97,
+   "academy": 96,
    "amc": 11,
-   "cinematheque": 94,
-   "revivalhub": 1093
+   "cinematheque": 92,
+   "revivalhub": 1076
   }
  }
 }
