@@ -49313,11 +49313,15 @@
   "revivalhub"
  ],
  "stats": {
+  "alerts": 0,
+  "checks": 1,
+  "last_check": 1798642838,
   "last_digest": "2026-12-29",
+  "new": 0,
   "tracked": {
    "academy": 96,
    "amc": 11,
-   "cinematheque": 92,
+   "cinematheque": 90,
    "revivalhub": 1051
   }
  }
