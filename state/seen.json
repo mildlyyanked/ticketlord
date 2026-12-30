@@ -3395,6 +3395,11 @@
    "last_seen": 1798588800,
    "title": "The Mist"
   },
+  "cinematheque:5568912": {
+   "first_seen": 1798588800,
+   "last_seen": 1798588800,
+   "title": "Casualties of War"
+  },
   "cinematheque:5568914": {
    "first_seen": 1798070400,
    "last_seen": 1798588800,
@@ -3415,6 +3420,11 @@
    "last_seen": 1798588800,
    "title": "Skinamarink"
   },
+  "cinematheque:5568926": {
+   "first_seen": 1798588800,
+   "last_seen": 1798588800,
+   "title": "Artificial"
+  },
   "cinematheque:5568928": {
    "first_seen": 1797552000,
    "last_seen": 1798588800,
@@ -3430,6 +3440,11 @@
    "last_seen": 1798588800,
    "title": "Bob & Carol & Ted & Alice"
   },
+  "cinematheque:5568938": {
+   "first_seen": 1798588800,
+   "last_seen": 1798588800,
+   "title": "To Wong Foo, Thanks for Everything! Julie Newmar"
+  },
   "cinematheque:5568942": {
    "first_seen": 1794960000,
    "last_seen": 1798588800,
@@ -3444,6 +3459,11 @@
    "first_seen": 1798416000,
    "last_seen": 1798588800,
    "title": "Netflix Documentary Short Films Program"
+  },
+  "cinematheque:5568948": {
+   "first_seen": 1798588800,
+   "last_seen": 1798588800,
+   "title": "Carlito's Way"
   },
   "cinematheque:5568956": {
    "first_seen": 1797984000,
@@ -3474,6 +3494,11 @@
    "first_seen": 1797897600,
    "last_seen": 1798588800,
    "title": "The Natural"
+  },
+  "cinematheque:5568978": {
+   "first_seen": 1798588800,
+   "last_seen": 1798588800,
+   "title": "Romeo + Juliet"
   },
   "cinematheque:5568982": {
    "first_seen": 1794960000,
@@ -3589,6 +3614,11 @@
    "first_seen": 1797897600,
    "last_seen": 1798588800,
    "title": "The Invite"
+  },
+  "cinematheque:5569086": {
+   "first_seen": 1798588800,
+   "last_seen": 1798588800,
+   "title": "THE ODYSSEY in 70mm"
   },
   "cinematheque:5569090": {
    "first_seen": 1797897600,
@@ -30635,6 +30665,11 @@
    "last_seen": 1793577600,
    "title": "Sam Wasson Presents ARSENIC AND OLD LACE"
   },
+  "url:https://americancinematheque.com/now-showing/artificial-01-09-2027|2027-01-09": {
+   "first_seen": 1798588800,
+   "last_seen": 1798588800,
+   "title": "Artificial"
+  },
   "url:https://americancinematheque.com/now-showing/ash-and-crayons-11-13-2026|2026-11-13": {
    "first_seen": 1793836800,
    "last_seen": 1794614400,
@@ -30950,6 +30985,11 @@
    "last_seen": 1795651200,
    "title": "Cameron Winter at Carnegie Hall"
   },
+  "url:https://americancinematheque.com/now-showing/carlitos-way-01-12-2027|2027-01-12": {
+   "first_seen": 1798588800,
+   "last_seen": 1798588800,
+   "title": "Carlito's Way"
+  },
   "url:https://americancinematheque.com/now-showing/carol-12-17-2026|2026-12-17": {
    "first_seen": 1796947200,
    "last_seen": 1797552000,
@@ -30964,6 +31004,11 @@
    "first_seen": 1797465600,
    "last_seen": 1798070400,
    "title": "Carol"
+  },
+  "url:https://americancinematheque.com/now-showing/casualties-of-war-01-06-2027|2027-01-06": {
+   "first_seen": 1798588800,
+   "last_seen": 1798588800,
+   "title": "Casualties of War"
   },
   "url:https://americancinematheque.com/now-showing/changemakers-block-7-11-07-2026|2026-11-07": {
    "first_seen": 1791849600,
@@ -32145,6 +32190,11 @@
    "last_seen": 1798588800,
    "title": "Ricochet"
   },
+  "url:https://americancinematheque.com/now-showing/romeo-juliet-01-17-2027|2027-01-17": {
+   "first_seen": 1798588800,
+   "last_seen": 1798588800,
+   "title": "Romeo + Juliet"
+  },
   "url:https://americancinematheque.com/now-showing/rosalie-blanche-11-20-2026|2026-11-20": {
    "first_seen": 1791849600,
    "last_seen": 1795219200,
@@ -32595,6 +32645,11 @@
    "last_seen": 1797206400,
    "title": "The Ninth Configuration"
   },
+  "url:https://americancinematheque.com/now-showing/the-odyssey-in-70mm-01-09-2027|2027-01-09": {
+   "first_seen": 1798588800,
+   "last_seen": 1798588800,
+   "title": "THE ODYSSEY in 70mm"
+  },
   "url:https://americancinematheque.com/now-showing/the-only-living-pickpocket-in-new-york-01-09-2027|2027-01-09": {
    "first_seen": 1797552000,
    "last_seen": 1798588800,
@@ -32764,6 +32819,11 @@
    "first_seen": 1796256000,
    "last_seen": 1796947200,
    "title": "To Live and Die in L.a."
+  },
+  "url:https://americancinematheque.com/now-showing/to-wong-foo-thanks-for-everything-julie-newmar-01-10-2027|2027-01-10": {
+   "first_seen": 1798588800,
+   "last_seen": 1798588800,
+   "title": "To Wong Foo, Thanks for Everything! Julie Newmar"
   },
   "url:https://americancinematheque.com/now-showing/tokyo-godfathers-12-23-2026|2026-12-23": {
    "first_seen": 1796083200,
@@ -49313,16 +49373,16 @@
   "revivalhub"
  ],
  "stats": {
-  "alerts": 0,
-  "checks": 1,
-  "last_check": 1798642838,
+  "alerts": 6,
+  "checks": 2,
+  "last_check": 1798665195,
   "last_digest": "2026-12-29",
-  "new": 0,
+  "new": 6,
   "tracked": {
    "academy": 96,
    "amc": 11,
-   "cinematheque": 90,
-   "revivalhub": 1051
+   "cinematheque": 96,
+   "revivalhub": 1050
   }
  }
 }
