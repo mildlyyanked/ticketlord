@@ -49544,8 +49544,8 @@
  ],
  "stats": {
   "alerts": 11,
-  "checks": 4,
-  "last_check": 1798708460,
+  "checks": 5,
+  "last_check": 1798738084,
   "last_digest": "2026-12-29",
   "new": 23,
   "tracked": {
