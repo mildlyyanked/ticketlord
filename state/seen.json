@@ -49544,15 +49544,15 @@
  ],
  "stats": {
   "alerts": 11,
-  "checks": 3,
-  "last_check": 1798682029,
+  "checks": 4,
+  "last_check": 1798708460,
   "last_digest": "2026-12-29",
   "new": 23,
   "tracked": {
-   "academy": 95,
+   "academy": 94,
    "amc": 11,
-   "cinematheque": 113,
-   "revivalhub": 1041
+   "cinematheque": 110,
+   "revivalhub": 1020
   }
  }
 }
