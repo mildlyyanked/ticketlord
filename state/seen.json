@@ -1775,6 +1775,11 @@
    "last_seen": 1798675200,
    "title": "THE LIBERATION"
   },
+  "amc:amc-st-149972269": {
+   "first_seen": 1798675200,
+   "last_seen": 1798675200,
+   "title": "La Bola Negra"
+  },
   "cinematheque:5563671": {
    "first_seen": 1791849600,
    "last_seen": 1792281600,
@@ -3654,6 +3659,11 @@
    "first_seen": 1797984000,
    "last_seen": 1798675200,
    "title": "Spider-man: Brand New Day"
+  },
+  "cinematheque:5569080": {
+   "first_seen": 1798675200,
+   "last_seen": 1798675200,
+   "title": "Mouse"
   },
   "cinematheque:5569082": {
    "first_seen": 1797897600,
@@ -30580,6 +30590,11 @@
    "last_seen": 1798675200,
    "title": "THE LIBERATION"
   },
+  "url:https://amctheatres.com/showtimes/all/2027-01-08/thegrove/all/149972269|2027-01-08": {
+   "first_seen": 1798675200,
+   "last_seen": 1798675200,
+   "title": "La Bola Negra"
+  },
   "url:https://amctheatres.com/showtimes/all/2027-01-09/centurycity/all/149823472|2027-01-09": {
    "first_seen": 1797897600,
    "last_seen": 1798675200,
@@ -32029,6 +32044,11 @@
    "first_seen": 1791849600,
    "last_seen": 1792886400,
    "title": "Motherwitch"
+  },
+  "url:https://americancinematheque.com/now-showing/mouse-01-07-2027|2027-01-07": {
+   "first_seen": 1798675200,
+   "last_seen": 1798675200,
+   "title": "Mouse"
   },
   "url:https://americancinematheque.com/now-showing/mr-irrelevant-12-16-2026|2026-12-16": {
    "first_seen": 1796688000,
@@ -49543,16 +49563,16 @@
   "revivalhub"
  ],
  "stats": {
-  "alerts": 11,
-  "checks": 5,
-  "last_check": 1798738084,
+  "alerts": 13,
+  "checks": 6,
+  "last_check": 1798757338,
   "last_digest": "2026-12-29",
-  "new": 23,
+  "new": 25,
   "tracked": {
    "academy": 94,
-   "amc": 11,
-   "cinematheque": 110,
-   "revivalhub": 1020
+   "amc": 12,
+   "cinematheque": 111,
+   "revivalhub": 1011
   }
  }
 }
